@@ -27,7 +27,7 @@ DEFAULT_CONTEXT_WINDOW = 16384
 DEFAULT_OLLAMA_URL = "http://localhost:11434"
 # DEFAULT_OLLAMA_MODEL = "hf.co/nctu6/Gemma-3-TAIDE-12b-Chat-GGUF:Q4_K_M"
 # DEFAULT_OLLAMA_MODEL = "hf.co/nctu6/Llama-3.1-TAIDE-LX-8B-Chat-GGUF:Q6_K"
-DEFAULT_OLLAMA_MODEL = "gpt-oss:latest"
+DEFAULT_OLLAMA_MODEL = "qwen3:8b"
 
 
 # Local Graph Model Configuration

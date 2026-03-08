@@ -16,3 +16,4 @@ scikit-learn==1.8.0
 sentence-transformers==5.2.0
 streamlit==1.52.2
 markdown==3.10
+psutil==6.1.1

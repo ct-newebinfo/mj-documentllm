@@ -173,3 +173,9 @@ cython_debug/
 # Project specific
 logs/
 debug_payload.json
+
+# HuggingFace Models Cache
+HuggingFace/
+
+# Runtime Data and Caches
+data/
