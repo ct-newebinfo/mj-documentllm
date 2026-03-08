@@ -1,0 +1,239 @@
+/* Document LLM Agent - UI Design Tokens & Styles */
+/* 高對比設計 - 易讀優先 */
+
+:root {
+    /* 配色方案 - 現代活力 */
+    --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    --secondary-gradient: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+    --accent-gradient: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+    --accent-color: #7c3aed;
+
+    /* 背景與卡片 */
+    --main-bg: #f8fafc;
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --card-border: rgba(226, 232, 240, 0.6);
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.3);
+
+    /* 效果 */
+    --border-radius: 16px;
+    --shadow-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    --blur: blur(12px);
+}
+
+
+/* Base Styles */
+.main {
+    background: var(--main-bg) !important;
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Sidebar Styling - 淺色高對比 */
+section[data-testid="stSidebar"] {
+    background: var(--sidebar-bg) !important;
+    border-right: 1px solid #e2e8f0 !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: var(--sidebar-text) !important;
+}
+
+section[data-testid="stSidebar"] .stMarkdown h1,
+section[data-testid="stSidebar"] .stMarkdown h2,
+section[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #0f172a !important;
+    font-weight: 700 !important;
+}
+
+section[data-testid="stSidebar"] .stMarkdown p,
+section[data-testid="stSidebar"] .stMarkdown label,
+section[data-testid="stSidebar"] label {
+    color: #334155 !important;
+    font-weight: 500 !important;
+}
+
+/* Radio button 高亮效果 */
+section[data-testid="stSidebar"] .stRadio>div {
+    gap: 8px;
+}
+
+section[data-testid="stSidebar"] .stRadio label {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    padding: 10px 14px !important;
+    transition: all 0.2s ease !important;
+    color: #334155 !important;
+}
+
+section[data-testid="stSidebar"] .stRadio label:hover {
+    background: #f1f5f9 !important;
+    border-color: #6366f1 !important;
+}
+
+section[data-testid="stSidebar"] .stRadio label[data-checked="true"] {
+    background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%) !important;
+    border-color: #6366f1 !important;
+    color: #4338ca !important;
+}
+
+/* Selectbox 美化 */
+section[data-testid="stSidebar"] .stSelectbox>div>div {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    color: #1e293b !important;
+}
+
+/* Expander in sidebar */
+section[data-testid="stSidebar"] .streamlit-expanderHeader {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    color: #1e293b !important;
+    font-weight: 600 !important;
+}
+
+/* Glassmorphism Cards */
+div[data-testid="stVerticalBlock"]>div[style*="border"] {
+    background: var(--card-bg) !important;
+    backdrop-filter: var(--blur);
+    -webkit-backdrop-filter: var(--blur);
+    border: 1px solid var(--card-border) !important;
+    border-radius: var(--border-radius) !important;
+    padding: 1.5rem !important;
+    box-shadow: var(--shadow-soft) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+div[data-testid="stVerticalBlock"]>div[style*="border"]:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md) !important;
+}
+
+
+/* Header Styling - More Compact */
+.main-header {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+    font-size: 1.8rem;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* Chat UI Overhaul */
+.stChatMessage {
+    border-radius: 16px !important;
+    margin-bottom: 12px !important;
+}
+
+.stChatMessage[data-testid="stChatMessageUser"] {
+    background: #eef2ff !important;
+    border: 1px solid #c7d2fe;
+}
+
+.stChatMessage[data-testid="stChatMessageAssistant"] {
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0;
+}
+
+/* Custom Buttons - 漸層效果 */
+.stButton>button {
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    font-weight: 600 !important;
+    background: var(--primary-gradient) !important;
+    border: none !important;
+    color: white !important;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.35);
+}
+
+/* Dataframe Styling */
+.stDataFrame {
+    border-radius: 12px !important;
+    overflow: hidden;
+    border: 1px solid #e2e8f0 !important;
+}
+
+/* Expander - 主區域 */
+.st-emotion-cache-1pxm8iy,
+.streamlit-expanderHeader {
+    background: #f8fafc !important;
+    border-radius: var(--border-radius) !important;
+    border: 1px solid #e2e8f0 !important;
+}
+
+/* Tooltip & Success colors */
+.stSuccess {
+    background-color: #dcfce7 !important;
+    border: 1px solid #86efac !important;
+    color: #166534 !important;
+}
+
+.stInfo {
+    background-color: #dbeafe !important;
+    border: 1px solid #93c5fd !important;
+    color: #1e40af !important;
+}
+
+.stWarning {
+    background-color: #fef3c7 !important;
+    border: 1px solid #fcd34d !important;
+    color: #92400e !important;
+}
+
+.stError {
+    background-color: #fee2e2 !important;
+    border: 1px solid #fca5a5 !important;
+    color: #991b1b !important;
+}
+
+/* Divider 樣式 */
+hr {
+    border-color: #e2e8f0 !important;
+}
+
+/* File Uploader 美化 */
+section[data-testid="stSidebar"] .stFileUploader {
+    background: #ffffff !important;
+    border: 2px dashed #cbd5e1 !important;
+    border-radius: 10px !important;
+    padding: 16px !important;
+}
+
+section[data-testid="stSidebar"] .stFileUploader:hover {
+    border-color: #6366f1 !important;
+    background: #f8fafc !important;
+}
+
+/* Input 輸入框 */
+.stTextInput input,
+.stTextArea textarea {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    color: #0f172a !important;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15) !important;
+}
+
+/* Chat Input 特別處理 */
+.stChatInput {
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 24px !important;
+}
