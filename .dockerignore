@@ -1,0 +1,9 @@
+.git/
+venv/
+data/
+HuggingFace/
+__pycache__/
+*.pyc
+logs/
+.streamlit/secrets.toml
+debug_payload.json
